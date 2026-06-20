@@ -1,0 +1,126 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #e0f2fe, #f8fbff);
+    color: #0f172a;
+    padding: 30px 20px;
+}
+
+
+body {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/*Titulos*/
+h1 {
+    text-align: center;
+    font-size: 2.2rem;
+    color: #0f4c81;
+    margin-bottom: 30px;
+    letter-spacing: 0.5px;
+}
+
+h2 {
+    color: #1d4ed8;
+    margin: 28px 0 14px;
+    padding-left: 8px;
+    font-size: 1.35rem;
+}
+
+/*Formularios*/
+input {
+    width: 100%;
+    max-width: 520px;
+    display: block;
+    padding: 12px 14px;
+    margin: 8px 0;
+    border: 1px solid #b6d9f5;
+    border-radius: 10px;
+    background: #ffffff;
+    color: #0f172a;
+    font-size: 15px;
+    outline: none;
+    transition: all 0.25s ease;
+    box-shadow: 0 2px 8px rgba(14, 116, 144, 0.05);
+}
+
+input::placeholder {
+    color: #64748b;
+}
+
+input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.15);
+    transform: translateY(-1px);
+}
+
+/*Botones*/
+button {
+    background: linear-gradient(135deg, #2563eb, #0ea5e9);
+    color: #ffffff;
+    border: none;
+    padding: 11px 18px;
+    margin-top: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0.2px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+    box-shadow: 0 8px 18px rgba(37, 99, 235, 0.22);
+}
+
+button:hover {
+    filter: brightness(1.05);
+    box-shadow: 0 10px 22px rgba(37, 99, 235, 0.28);
+    transform: translateY(-1px);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+/*Mensajes*/
+p, pre {
+    max-width: 850px;
+    margin-top: 12px;
+    padding: 14px;
+    background: #ffffff;
+    border: 1px solid #d7e8f7;
+    border-radius: 12px;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    box-shadow: 0 4px 12px rgba(2, 132, 199, 0.06);
+    color: #0f172a;
+}
+
+pre {
+    overflow-x: auto;
+}
+
+/*separadores*/
+hr {
+    border: none;
+    border-top: 1px solid #cfe7fb;
+    margin: 28px 0;
+}
+
+/*Secciones*/
+section {
+    background: rgba(255, 255, 255, 0.65);
+    backdrop-filter: blur(4px);
+    border: 1px solid #d7e8f7;
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 18px;
+    box-shadow: 0 6px 18px rgba(14, 116, 144, 0.06);
+}
+

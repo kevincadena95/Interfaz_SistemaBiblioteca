@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<link rel="stylesheet" href="../style.css">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Editoriales API</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Editoriales API</h1>
+
+<!-- ======== CREAR ======== -->
+<h2>Crear Editorial</h2>
+<input type="text" id="nombre" placeholder="Nombre"><br>
+<input type="text" id="paisOrigen" placeholder="País de origen"><br>
+<input type="text" id="direccion" placeholder="Dirección"><br>
+<input type="text" id="telefonoContacto" placeholder="Teléfono de contacto"><br>
+<input type="email" id="correo" placeholder="Correo"><br>
+<input type="text" id="representante" placeholder="Representante"><br>
+<button onclick="crear()">Crear</button>
+<p id="msg-crear"></p>
+
+<hr>
+
+<!-- ======== BUSCAR POR ID ======== -->
+<h2>Buscar por ID</h2>
+<input type="number" id="buscar-id" placeholder="ID">
+<button onclick="buscarPorId()">Buscar</button>
+<pre id="msg-buscar"></pre>
+
+<hr>
+
+<!-- ======== ACTUALIZAR ======== -->
+<h2>Actualizar Editorial</h2>
+<input type="number" id="upd-id" placeholder="ID a actualizar"><br>
+<input type="text" id="upd-nombre" placeholder="Nuevo nombre"><br>
+<input type="text" id="upd-paisOrigen" placeholder="Nuevo país de origen"><br>
+<input type="text" id="upd-direccion" placeholder="Nueva dirección"><br>
+<input type="text" id="upd-telefonoContacto" placeholder="Nuevo teléfono de contacto"><br>
+<input type="email" id="upd-correo" placeholder="Nuevo correo"><br>
+<input type="text" id="upd-representante" placeholder="Nuevo representante"><br>
+<button onclick="actualizar()">Actualizar</button>
+<p id="msg-actualizar"></p>
+
+<hr>
+
+<!-- ======== ELIMINAR ======== -->
+<h2>Eliminar Editorial</h2>
+<input type="number" id="eliminar-id" placeholder="ID a eliminar">
+<button onclick="eliminar()">Eliminar</button>
+<p id="msg-eliminar"></p>
+
+<hr>
+
+<!-- ======== LISTA ======== -->
+<h2>Lista de Editoriales</h2>
+<button onclick="cargarEditoriales()">Cargar lista</button>
+<pre id="msg-lista"></pre>
+
+<script src="app.js"></script>
+
+</body>
+</html>
